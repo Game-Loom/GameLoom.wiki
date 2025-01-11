@@ -2,21 +2,15 @@
 [Install Java](https://www.java.com/en/download/help/mac_install.html)
 
 ### Install JavaFX 22 or Later
-[Install JavaFx](https://www.oracle.com/java/technologies/install-javafx-sdk.html)
+* [Install JavaFx](https://www.oracle.com/java/technologies/install-javafx-sdk.html)
+* Set up the JavaFX module path in your IDE
 
 ### Building 
-1. Download [GameLoom.zip](https://github.com/Game-Loom/GameLoom/blob/development/GameLoom.zip)
-2. Extract the file to your desired location 
+Clone the Repository:
+   ```bash
+   git clone https://github.com/your-repository/GameLoom.git
+   ```
 
 ### Running
-1. In the terminal window, run with the following command, replacing `<insert_path_to_extracted_folder>` with the file path of the location
-
-```bash
-java --module-path <insert_path_to_extracted_folder>/GameLoom/lib/mac/javafx-sdk-22.0.2/lib/ --add-modules javafx.controls,javafx.fxml -jar GameLoom.jar
-```
-
-2. For example:
-
-```bash
-java --module-path /home/chris/Downloads/GameLoom/lib/mac/javafx-sdk-22.0.2/lib/ --add-modules javafx.controls,javafx.fxml -jar GameLoom.jar
-```
+* Compile and run GUIDriver.java using your preferred IDE or build tool.
+* Ensure the JavaFX --module-path argument is configured correctly for your environment (especially if using VSCode).
