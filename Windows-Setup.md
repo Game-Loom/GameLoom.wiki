@@ -1,4 +1,4 @@
-# Table of Contents
+## Table of Contents
 You can setup the program via
 1. Setup Tutorial Video
 2. Instruction Guide
