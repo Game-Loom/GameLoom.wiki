@@ -1,4 +1,3 @@
-# FREQUENTLY ASKED QUESTIONS (FAQ)
 This page includes frequently-asked questions about how to operate GameLoom.
 
 ## Q: What is GameLoom?
