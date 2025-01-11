@@ -4,7 +4,7 @@ You can setup the program via
 2. Setup Instruction Guide
 
 ## Setup Tutorial Video
-[![How to Run GameLoom From a Jar File in Linux](https://github.com/user-attachments/assets/47a3d036-3ba3-4877-a8ab-16b94b54c39b)](https://www.youtube.com/watch?v=tZD4-sFCjF0&t=15s)
+[![How to Run GameLoom From a Jar File in Linux](https://github.com/user-attachments/assets/8e5f662a-1fb8-4462-8412-a75a655c2ed8)](https://www.youtube.com/watch?v=tZD4-sFCjF0&t=15s)
 
 ## Setup Instruction Guide
 
