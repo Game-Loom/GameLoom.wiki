@@ -8,7 +8,7 @@ You can setup the program via
 
 ## Setup Instruction Guide
 
-###Install Java 22 or later
+### Install Java 22 or later
 [Install Java](https://www.java.com/en/download/help/download_options.html#windows)
 
 ### Building 
