@@ -1,7 +1,3 @@
-Table of Contents
-You can setup the program via
-1. Instruction Guide
-
 ##Instruction Guide
 
 ### Install Java 22 or later
