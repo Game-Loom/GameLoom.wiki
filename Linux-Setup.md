@@ -12,7 +12,7 @@ You can setup the program via
 [Install Java](https://www.java.com/en/download/help/download_options.html#windows)
 
 ### Building 
-1. Download [GameLoom.zip](https://rawcdn.githack.com/Game-Loom/GameLoom/e2a7036f83844198a9da7e7d9b955df38eb0d61e/GameLoom.zip)
+1. Download [GameLoom.zip](https://github.com/Game-Loom/GameLoom/blob/development/GameLoom.zip)
 2. Extract the file to your desired location 
 
 ### Running
