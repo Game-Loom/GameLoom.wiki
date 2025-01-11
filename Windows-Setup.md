@@ -4,8 +4,7 @@ You can setup the program via
 2. Instruction Guide
 
 ## Setup Tutorial Video
-[![How to Run GameLoom From a Jar File in Windows](https://github.com/user-attachments/assets/47a3d036-3ba3-4877-a8ab-16b94b54c39b)](https://www.youtube.com/watch?v=uOQYS-_5dvU&list=PLHR8Uilp9JUiu-7pFWpwln-JUUtYWXCSD&index=1)
-
+[![How to Run GameLoom From a Jar File in Windows](https://github.com/user-attachments/assets/8494a21f-6193-4fc0-ae4e-1da880254c8d)](https://www.youtube.com/watch?v=uOQYS-_5dvU&list=PLHR8Uilp9JUiu-7pFWpwln-JUUtYWXCSD&index=1)
 
 ## Setup Instructions
 
