@@ -9,11 +9,11 @@ You can setup the program via
 
 ## Setup Instructions
 
-### Install Java 22 or later
+### 1. Install Java 22 or later
 [Install Java](https://www.java.com/en/download/help/download_options.html#windows)
 
-### Building
+### 2. Building
 - Open GameLoom.zip
 
-### Running
+### 3. Running
 - Insert Instructions Here
