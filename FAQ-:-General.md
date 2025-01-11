@@ -20,10 +20,10 @@ GameLoom supports all csv files that were be made to represent game data, even y
 
 - Additionally, the included README and the help tab of the software itself both offer instructions for obtaining and using csv files generated from existing game library exporters for the following platforms:
 
-    - Steam: (Lorenzo Stanco's Steam Library Exporter): https://www.lorenzostanco.com/lab/steam/
-    - Nintendo eShop: (eshop-purchase-history): https://github.com/redphx/eshop-purchase-history
-    - PlayStation: (PSDLE): https://repod.github.io/psdle/
-    - itch.io: (Itch.io Library to CSV Scraper): https://gist.github.com/abraxas86/ad72ba46b6cdd86dc63058bba0c629c2#file-itchiocollectiontocsv-user-js
+    - Steam: [Lorenzo Stanco's Steam Library Exporter](https://www.lorenzostanco.com/lab/steam/)
+    - Nintendo eShop: [eshop-purchase-history](https://github.com/redphx/eshop-purchase-history)
+    - PlayStation [PSDLE](https://repod.github.io/psdle/)
+    - itch.io: [Itch.io Library to CSV Scraper](https://gist.github.com/abraxas86/ad72ba46b6cdd86dc63058bba0c629c2#file-itchiocollectiontocsv-user-js)
 
 
 ## How do I import my existing custom game library into GameLoom?
@@ -88,7 +88,7 @@ GameLoom supports *any and all fields you wish to track,* and whatever choices y
 ## How do I update GameLoom?
 Since using GameLoom is a fully network free experience, it does not yet support automatic updates.
 - To update, download the latest version from the official repository and replace your current version.
-    - (Official Repository): https://github.com/Game-Loom/GameLoom
+- [Official Repository](https://github.com/Game-Loom/GameLoom)
 
 
 ## How do I contact GameLoom support if I need some help?
