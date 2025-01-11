@@ -4,5 +4,5 @@
 # Building
 - Open GameLoom.zip
 
-# Running GameLoom
+# Running
 - Insert Instructions Here
