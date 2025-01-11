@@ -3,7 +3,7 @@ You can setup the program via
 1. Instruction Guide
 
 
-###Install Java 22 or later
+### Install Java 22 or later
 [Install Java](https://www.java.com/en/download/help/mac_install.html)
 
 ### Building 
