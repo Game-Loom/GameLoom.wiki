@@ -9,6 +9,7 @@ GameLoom is designed to do the following:
 - Allow users to track both physical and digital games across multiple platforms.
 - Operate offline for usability in areas with limited or no internet connectivity.
 - Give protection from user and system errors that can compromise the library.
+- Handle CSV formats provided by game account exporters
 
 ## What Problem does GameLoom Solve?
 Gamers with extensive libraries face the challenge of managing their collections spread across multiple platforms, accounts, and physical media (e.g. actual disks). One very common method for gamers to amass a collection is to go to things like yard sales, flea markets, expo centers during various events, etc. Many of these locations have spotty, or nonexistent network connection on a mobile device. In this environment, the only viable method of tracking games is via a traditional spreadsheet.
