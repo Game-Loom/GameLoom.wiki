@@ -1,3 +1,3 @@
 Welcome to the GameLoom wiki!
-#Home Page
+# Home Page
 General Information about our project.
