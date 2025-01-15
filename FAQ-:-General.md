@@ -95,6 +95,7 @@ Since using GameLoom is a fully network free experience, it does not yet support
 
 ## Why are there duplicate entries?
 If you are using a platform exporter, it may fail to grab the entire title. While it may appear to be in the same game, the game data is different and thus, the system stores it as two different entries.
+![LimitationNew](https://github.com/user-attachments/assets/465f9c9d-2987-4b55-8ea3-9f2eb8915b06)
 
 ## How do I contact GameLoom support if I need some help?
 You can contact support via email at GameLoomHelp@gmail.com
