@@ -90,6 +90,9 @@ Since using GameLoom is a fully network free experience, it does not yet support
 - To update, download the latest version from the official repository and replace your current version.
 - [Official Repository](https://github.com/Game-Loom/GameLoom)
 
+## Why are there duplicate entries?
+If you are using a platform exporter, it may fail to grab the entire title.
+![ezgif-1-3575734491](https://github.com/user-attachments/assets/2e24263d-eb18-493e-b3a5-a7eab3e81019)
 
 ## How do I contact GameLoom support if I need some help?
 You can contact support via email at GameLoomHelp@gmail.com
