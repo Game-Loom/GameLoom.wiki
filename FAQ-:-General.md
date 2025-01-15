@@ -1,6 +1,9 @@
 This page includes frequently-asked questions about how to operate GameLoom.
 
 ## What is GameLoom?
+<br/>
+<img src="https://github.com/user-attachments/assets/d63f1d33-ccf7-42e7-bfd9-7f8fa61d3d79" width="500">
+
 GameLoom is a personal game library manager that helps users catalog their physical and digital game collections across multiple platforms into a composite library.
 
 
